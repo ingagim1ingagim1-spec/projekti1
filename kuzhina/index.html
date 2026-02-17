@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Montime Profesionale | Kuzhina, Laminat, Sanitari</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* Ngjyrat dhe Stili Bazë */
+        :root {
+            --primary: #003366; /* E kaltër profesionale */
+            --accent: #ff9900;  /* E portokalltë për aksion */
+            --light: #f4f4f4;
+            --dark: #333;
+        }
+
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; line-height: 1.6; color: var(--dark); }
+        header { background: var(--primary); color: white; padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 1000; }
+        .logo { font-size: 1.5rem; font-weight: bold; }
+        nav a { color: white; text-decoration: none; margin-left: 20px; font-weight: 500; }
+
+        /* Hero Section */
+        .hero { 
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover; background-position: center; height: 80vh; display: flex; flex-direction: column; 
+            justify-content: center; align-items: center; text-align: center; color: white; padding: 0 20px;
+        }
+        .hero h1 { font-size: 3rem; margin-bottom: 10px; }
+        .btn { background: var(--accent); color: white; padding: 12px 30px; text-decoration: none; border-radius: 5px; font-weight: bold; font-size: 1.1rem; transition: 0.3s; }
+        .btn:hover { background: #e68a00; }
+
+        /* Shërbimet */
+        .services { padding: 50px 5%; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; background: white; }
+        .service-card { padding: 20px; border: 1px solid #ddd; border-radius: 10px; text-align: center; transition: 0.3s; }
+        .service-card:hover { box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+        .service-card i { font-size: 3rem; color: var(--primary); margin-bottom: 15px; }
+
+        /* Pikat e Forta */
+        .features { background: var(--light); padding: 50px 5%; text-align: center; }
+        .feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; margin-top: 30px; }
+        .feature-item { padding: 15px; }
+        .feature-item h3 { color: var(--primary); }
+
+        /* FAQ */
+        .faq { padding: 50px 5%; max-width: 800px; margin: auto; }
+        details { background: #eee; margin-bottom: 10px; padding: 15px; border-radius: 5px; cursor: pointer; }
+        summary { font-weight: bold; }
+
+        /* Footer */
+        footer { background: var(--primary); color: white; text-align: center; padding: 30px; margin-top: 50px; }
+        .whatsapp-float { position: fixed; bottom: 20px; right: 20px; background: #25d366; color: white; width: 60px; height: 60px; border-radius: 50%; display: flex; justify-content: center; align-items: center; font-size: 30px; box-shadow: 2px 2px 10px rgba(0,0,0,0.2); }
+
+        @media (max-width: 768px) { .hero h1 { font-size: 2rem; } nav { display: none; } }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">MONTIME PROFESIONALE</div>
+    <nav>
+        <a href="#sherbimet">Shërbimet</a>
+        <a href="#faq">Pyetje</a>
+        <a href="#kontakti">Kontakti</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Montim me saktësi milimetrike!</h1>
+    <p>Kuzhina dhe shtëpia juaj në duart e profesionistëve.</p>
+    <a href="https://wa.me/38344000000" class="btn">Kërko një Ofertë Falas</a>
+</section>
+
+<section id="sherbimet" class="services">
+    <div class="service-card">
+        <i class="fas fa-kitchen-set"></i>
+        <h2>Montim Kuzhinash</h2>
+        <p>Instalimi i elementeve, prerja e banakut dhe montimi i pajisjeve elektro-shtëpiake.</p>
+    </div>
+    <div class="service-card">
+        <i class="fas fa-layer-group"></i>
+        <h2>Shtrim Laminati</h2>
+        <p>Përgatitja e dyshemesë, shtrim pa hapsira dhe montim profesional i plintave.</p>
+    </div>
+    <div class="service-card">
+        <i class="fas fa-faucet"></i>
+        <h2>Punime Sanitare</h2>
+        <p>Montim i guaskave, lavamanëve, dusheve dhe lidhjet e sigurta të ujit.</p>
+    </div>
+</section>
+
+<section class="features">
+    <h2>Pse të na zgjidhni ne?</h2>
+    <div class="feature-grid">
+        <div class="feature-item">
+            <h3>Saktësi Lazer</h3>
+            <p>Përdorim mjete moderne për nivelim perfekt.</p>
+        </div>
+        <div class="feature-item">
+            <h3>Punë e Pastër</h3>
+            <p>Largohemi vetëm pasi kemi pastruar çdo mbetje.</p>
+        </div>
+        <div class="feature-item">
+            <h3>Korrektësi</h3>
+            <p>Respektojmë orarin dhe afatet e premtuara.</p>
+        </div>
+        <div class="feature-item">
+            <h3>Garanci</h3>
+            <p>Siguri 100% për çdo punë të kryer.</p>
+        </div>
+    </div>
+</section>
+
+<section id="faq" class="faq">
+    <h2 style="text-align:center">Pyetjet e Shpeshta</h2>
+    <details>
+        <summary>Sa kushton montimi i një kuzhine?</summary>
+        <p>Çmimi varet nga madhësia. Na dërgoni fotot për një vlerësim të saktë.</p>
+    </details>
+    <details>
+        <summary>A jepni garanci për punën?</summary>
+        <p>Po, ne garantojmë çdo montim teknik që kryejmë.</p>
+    </details>
+    <details>
+        <summary>Sa kohë merr shtrimi i laminatit?</summary>
+        <p>Një dhomë mesatare përfundohet brenda ditës.</p>
+    </details>
+</section>
+
+<footer id="kontakti">
+    <p>&copy; 2026 Montime Profesionale. Të gjitha të drejtat e rezervuara.</p>
+    <p>Tel: +383 44 000 000 | Email: info@montime.com</p>
+</footer>
+
+<a href="https://wa.me/38344000000" class="whatsapp-float">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+</body>
+</html>
